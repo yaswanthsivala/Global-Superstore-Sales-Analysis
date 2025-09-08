@@ -1,27 +1,99 @@
-This project involved a comprehensive analysis of sales data from a global superstore to identify key business insights and performance metrics. The goal was to build an interactive dashboard that provides a clear overview of sales, profits, and customer behavior across different regions and product categories.
+#  Global Superstore Sales Analysis (Power BI)
 
-Key Features
-Data Preparation: Handled data cleaning and transformation in Power Query.
+##  Project Overview
 
-Custom Metrics: Created new calculated columns and measures using DAX, including a "Profit Margin" metric.
+This project presents a comprehensive sales analysis of the Global Superstore dataset using **Microsoft Power BI**. The primary objective was to uncover key business insights, identify performance metrics, and develop an **interactive dashboard** to monitor **sales, profits**, and **customer behavior** across regions and product categories.
 
-Interactive Dashboard: Designed a multi-page dashboard with various visualizations, allowing for granular analysis of sales data.
+---
 
-Dynamic Filtering: Implemented interactive slicers to filter data by year, region, and product segment.
+## Phase 1: Data Preparation and Transformation
 
-Tools & Technologies
-Microsoft Power BI
+### Data Loading
+- Imported the **Orders** sheet from the Global Superstore Excel file into **Power BI Desktop**.
 
-Power Query
+###  Data Cleaning
+- Removed null values from the **Sales**, **Profit**, and **Quantity** columns to ensure data quality.
 
-DAX
+###  Data Typing
+- Standardized data types for analysis:
+  - `Order Date` → Date
+  - `Sales`, `Profit` → Decimal Number
+  - `Quantity` → Whole Number
 
-Data Analysis & Insights
-Profitability Trends: Analyzed profit margins across different product sub-categories to identify top performers and areas for improvement.
+### Custom Column
+- Created a new column:  
+  `Profit Margin = [Profit] / [Sales]`  
+  to analyze profitability at a granular level.
 
-Regional Performance: Visualized sales and profit by region and country to highlight geographical strengths and weaknesses.
+---
 
-Customer Segmentation: Explored sales and profit trends across different customer segments (Consumer, Corporate, Home Office).
+## 📐 Phase 2: Dashboard Design
 
-How to Use
-To view the full interactive dashboard, download the Global sales.pbix file from this repository and open it with Power BI Desktop.
+### Structure
+- Designed a **multi-page interactive dashboard**:
+  - **Executive Summary**
+  - **Product & Regional Analysis**
+
+### Key Visualizations
+- **Line and Clustered Column Chart**:  
+  Visualizes **total sales** and **profit** by product category.
+
+- **Matrix Table**:  
+  Displays **sales**, **profit**, and **average profit margin** by **region** and **country**.
+
+- **Scatter Plot**:  
+  Illustrates the relationship between **sales** and **profit** by **sub-category**.
+
+### 🔍 Interactivity
+- Added slicers for:
+  - **Year**
+  - **Region**
+  - **Category**
+  - **Segment**  
+  to enable dynamic filtering and deep-dive analysis.
+
+---
+
+## Tools & Technologies
+
+- **Microsoft Power BI**
+- **Power Query**
+- **DAX (Data Analysis Expressions)**
+
+---
+
+## 📈 Data Analysis & Insights
+
+- **Profitability Trends**:  
+  Identified high- and low-performing product sub-categories through profit margin analysis.
+
+- **Regional Performance**:  
+  Highlighted strengths and weaknesses in sales and profit by **region** and **country**.
+
+- **Customer Segmentation**:  
+  Explored performance across customer segments:  
+  `Consumer`, `Corporate`, and `Home Office`.
+
+---
+
+## How to Use
+
+1. **Download** the `.pbix` file:  
+   `Global_Sales.pbix` from this repository.
+
+2. **Open** it with **Power BI Desktop**.
+
+3. **Explore** the interactive dashboard and use the slicers to analyze the data from different perspectives.
+
+---
+
+
+## 📁 Dataset Source
+The dataset used in this project is publicly available and commonly used for educational purposes:  
+**Global Superstore**
+
+---
+
+## 🏁 License
+This project is open-source and available under the [MIT License](LICENSE).
+
